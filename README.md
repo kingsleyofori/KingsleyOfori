@@ -18,3 +18,7 @@ I am a researcher interested in how **data, computational modelling, and digital
 My work sits across **construction, real estate, urban systems, and resilience**, with a growing focus on digital methods and evidence-based research.
 
 I use computation not simply to analyse data, but to **model problems, test scenarios, and understand how built-environment systems behave under changing conditions.**
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=kingsleyofori&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Profile views" />
+</p>
