@@ -2,6 +2,11 @@
 <h2 align="center">Hi 👋, I'm Kingsley.</h2>
 
 <p align="center">
+  <img src="https://komarev.com/ghpvc/?username=kingsleyofori&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Profile views" />
+</p>
+
+
+<p align="center">
   <a href="https://scholar.google.com/citations?user=R4GkaHMAAAAJ&hl=en">
     <img src="https://img.shields.io/badge/Google_Scholar-Profile-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" />
   </a>
@@ -19,6 +24,3 @@ My work sits across **construction, real estate, urban systems, and resilience**
 
 I use computation not simply to analyse data, but to **model problems, test scenarios, and understand how built-environment systems behave under changing conditions.**
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=kingsleyofori&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Profile views" />
-</p>
